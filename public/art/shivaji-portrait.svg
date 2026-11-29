@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <!--
+    PLACEHOLDER ARTWORK (original). A still, dignified painterly silhouette in profile:
+    pagdi with jiga (plume ornament) and pearl strings, beard, angarkha and shela,
+    set within a warm halo. Replace with a commissioned, reverent painting at
+    /public/art/shivaji-portrait.webp and update invite.assets.portrait.
+  -->
+  <defs>
+    <radialGradient id="bg" cx="0.52" cy="0.4" r="0.75">
+      <stop offset="0" stop-color="#7a2a14"/>
+      <stop offset="0.55" stop-color="#3e0c10"/>
+      <stop offset="1" stop-color="#1a0406"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe7a8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#f0a640" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#c25a14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="figure" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#2a0c08"/>
+      <stop offset="1" stop-color="#120404"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="1" x2="0">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset="1" stop-color="#c9a227" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="paint" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="4" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+      <feComponentTransfer in="g" result="g2"><feFuncA type="linear" slope="0.08"/></feComponentTransfer>
+      <feComposite in="g2" in2="SourceGraphic" operator="in" result="tex"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="tex"/></feMerge>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="canvasGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="9"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.9  0 0 0 0 0.7  0 0 0 0 0.4  0 0 0 0.07 0"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="318" cy="318" r="250" fill="url(#halo)"/>
+  <circle cx="318" cy="318" r="190" fill="none" stroke="#ffd27a" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="318" cy="318" r="204" fill="none" stroke="#ffd27a" stroke-opacity="0.18" stroke-width="1"/>
+
+  <g filter="url(#paint)">
+    <!-- rim light (offset silhouette) -->
+    <path filter="url(#soft)" fill="url(#rim)" opacity="0.9" transform="translate(5,-2)"
+      d="M240 482 C 228 452 222 430 220 410 C 204 380 196 352 198 318 C 200 268 222 222 268 200 C 304 184 352 182 384 196 C 404 206 414 226 414 250 C 414 264 413 276 410 284 C 405 292 405 304 408 314 C 412 322 418 334 426 346 C 431 354 433 360 427 364 C 422 367 417 367 414 369 C 424 371 433 369 440 362 C 439 372 430 381 416 386 C 419 400 421 418 419 438 C 416 462 408 484 398 500 C 388 496 377 490 368 488 C 366 494 366 500 366 506 C 404 520 448 548 470 590 C 486 624 490 676 490 720 L 490 800 L 110 800 L 110 720 C 112 652 134 598 172 562 C 196 540 222 522 240 506 Z"/>
+    <!-- figure: pagdi, profile, beard, angarkha -->
+    <path fill="url(#figure)"
+      d="M240 482 C 228 452 222 430 220 410 C 204 380 196 352 198 318 C 200 268 222 222 268 200 C 304 184 352 182 384 196 C 404 206 414 226 414 250 C 414 264 413 276 410 284 C 405 292 405 304 408 314 C 412 322 418 334 426 346 C 431 354 433 360 427 364 C 422 367 417 367 414 369 C 424 371 433 369 440 362 C 439 372 430 381 416 386 C 419 400 421 418 419 438 C 416 462 408 484 398 500 C 388 496 377 490 368 488 C 366 494 366 500 366 506 C 404 520 448 548 470 590 C 486 624 490 676 490 720 L 490 800 L 110 800 L 110 720 C 112 652 134 598 172 562 C 196 540 222 522 240 506 Z"/>
+    <!-- pagdi folds -->
+    <g fill="none" stroke="#5a2a12" stroke-width="3" stroke-linecap="round" opacity="0.8">
+      <path d="M212 300 C 260 262 330 250 404 262"/>
+      <path d="M206 330 C 250 300 320 286 400 290"/>
+      <path d="M226 236 C 270 220 330 214 388 226"/>
+    </g>
+    <!-- pearl strings on the pagdi -->
+    <g fill="#f6ead2">
+      <circle cx="236" cy="282" r="3"/><circle cx="252" cy="275" r="3"/><circle cx="268" cy="269" r="3"/><circle cx="284" cy="264" r="3"/>
+      <circle cx="300" cy="260" r="3"/><circle cx="316" cy="258" r="3"/><circle cx="332" cy="257" r="3"/><circle cx="348" cy="257" r="3"/>
+      <circle cx="364" cy="258" r="3"/><circle cx="380" cy="259" r="3"/><circle cx="394" cy="262" r="3"/>
+    </g>
+    <!-- jiga / sarpech ornament with plume -->
+    <path d="M336 194 C 333 156 314 126 276 106 C 296 130 310 160 316 194 Z" fill="#2a0c08" stroke="#c9a227" stroke-width="2" stroke-linejoin="round"/>
+    <g fill="#f6ead2"><circle cx="306" cy="146" r="2.5"/><circle cx="316" cy="162" r="2.5"/><circle cx="323" cy="178" r="2.5"/></g>
+    <ellipse cx="330" cy="206" rx="10" ry="14" fill="#c9a227"/>
+    <circle cx="330" cy="206" r="4.5" fill="#b0172f"/>
+    <!-- angarkha & shela detail -->
+    <path d="M352 506 C 330 560 300 640 290 800" fill="none" stroke="#c9a227" stroke-opacity="0.55" stroke-width="4"/>
+    <path d="M236 500 C 270 560 330 600 380 640 C 420 670 450 720 470 800" fill="none" stroke="#7a1a10" stroke-width="22" stroke-opacity="0.55"/>
+    <path d="M236 500 C 270 560 330 600 380 640 C 420 670 450 720 470 800" fill="none" stroke="#c9a227" stroke-width="2" stroke-opacity="0.6"/>
+    <!-- pearl mala -->
+    <path d="M300 520 C 320 580 360 610 410 612" fill="none" stroke="#f6ead2" stroke-width="5" stroke-dasharray="1 9" stroke-linecap="round"/>
+  </g>
+  <rect width="600" height="800" filter="url(#canvasGrain)"/>
+  <rect x="10" y="10" width="580" height="780" fill="none" stroke="#c9a227" stroke-width="3" stroke-opacity="0.6"/>
+</svg>

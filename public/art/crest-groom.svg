@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs><radialGradient id="g" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#9a7414"/></radialGradient></defs>
+  <g fill="url(#g)">
+    <path transform="rotate(0 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(22 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(45 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(67 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(90 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(112 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(135 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(157 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(180 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(202 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(225 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(247 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(270 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(292 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(315 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+<path transform="rotate(337 60 60)" d="M60 4 L64 20 L56 20 Z"/>
+  </g>
+  <circle cx="60" cy="60" r="38" fill="#6B0F1A" stroke="url(#g)" stroke-width="4"/>
+  <circle cx="60" cy="60" r="30" fill="none" stroke="url(#g)" stroke-width="1.5"/>
+  <!-- dhal (shield) with crossed talwars -->
+  <path d="M38 82 L82 38 M82 82 L38 38" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="60" cy="60" r="15" fill="#FF7722" stroke="url(#g)" stroke-width="3"/>
+  <circle cx="60" cy="60" r="4" fill="url(#g)"/>
+  <circle cx="53" cy="53" r="2" fill="url(#g)"/><circle cx="67" cy="53" r="2" fill="url(#g)"/>
+  <circle cx="53" cy="67" r="2" fill="url(#g)"/><circle cx="67" cy="67" r="2" fill="url(#g)"/>
+</svg>

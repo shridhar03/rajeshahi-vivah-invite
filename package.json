@@ -1,0 +1,44 @@
+{
+  "name": "rajeshahi-vivah-invite",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "assets:optimize": "node scripts/optimize-assets.mjs",
+    "og": "google-chrome --headless=new --no-sandbox --hide-scrollbars --virtual-time-budget=8000 --screenshot=public/og.png --window-size=1200,630 file://$PWD/scripts/og.html && convert public/og.png -quality 86 public/og.jpg && rm public/og.png"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.4.0",
+    "@react-three/postprocessing": "^3.0.4",
+    "@supabase/supabase-js": "^2.119.2",
+    "@theatre/core": "^0.7.2",
+    "detect-gpu": "^5.0.70",
+    "framer-motion": "^12.0.0",
+    "gsap": "^3.15.1",
+    "howler": "^2.2.4",
+    "lenis": "^1.3.29",
+    "next": "15.5.29",
+    "next-intl": "^4.16.2",
+    "postprocessing": "^6.37.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.180.0",
+    "zod": "^4.1.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.2.0",
+    "@theatre/studio": "^0.7.2",
+    "@types/howler": "^2.2.12",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.180.0",
+    "raw-loader": "^4.0.2",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "loader": { "enter": "Enter", "loading": "Preparing the celebration…", "dear": "Dear", "sound": "Best experienced with sound" },
+  "nav": { "mute": "Mute", "unmute": "Unmute", "language": "Language", "skip": "Skip to RSVP", "scroll": "Scroll to begin" },
+  "fort": { "subtitle": "Under the gaze of the Sahyadri" },
+  "gate": { "welcome": "Welcome" },
+  "events": { "title": "The Ceremonies", "dress": "Dress code", "venue": "Venue", "map": "Map", "calendar": "Add to calendar", "google": "Google Calendar" },
+  "countdown": { "title": "Time until the muhurta", "days": "Days", "hours": "Hours", "minutes": "Minutes", "seconds": "Seconds", "arrived": "The auspicious moment is here!" },
+  "venue": { "title": "The Venue", "directions": "Get Directions", "open": "Open in Google Maps" },
+  "rsvp": {
+    "intro": "Kindly let us know if you can join us",
+    "deadline": "Please reply by",
+    "name": "Your name", "phone": "Mobile number", "email": "Email (optional)",
+    "attending": "Will you attend?", "yes": "Joyfully accept", "no": "Regretfully decline",
+    "count": "Number of guests", "events": "Which ceremonies will you attend?", "message": "Your blessings",
+    "submit": "Seal & send", "sending": "Sending…",
+    "thanks": "Thank you! Your reply has reached the royal court.", "error": "Something went wrong. Please try again."
+  },
+  "finale": { "share": "Share on WhatsApp", "replay": "Watch again" }
+}
